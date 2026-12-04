@@ -92,7 +92,7 @@ Full-stack developer from Tashkent, Uzbekistan. I build websites, CRMs, mobile a
 
 | Проект | Что это | Стек |
 | --- | --- | --- |
-| [**Согласовано**](https://github.com/sty-alt/VippIProject) | Клиент одобряет смету мастерской по ссылке; версии смет, вопросы, AI-черновик объяснения. 55 unit + 13 интеграционных тестов | Next.js · Prisma · PostgreSQL · Playwright |
+| [**Согласовано**](https://github.com/sty-alt/soglasovano) | Клиент одобряет смету мастерской по ссылке; версии смет, вопросы, AI-черновик объяснения. 55 unit + 13 интеграционных тестов | Next.js · Prisma · PostgreSQL · Playwright |
 | [**Nexoda4TEAM**](https://github.com/sty-alt/Nexoda4TEAM) | Рабочее пространство команды: канбан, чат, документы, связь задач с GitHub | Next.js · Prisma · Zustand |
 | [**ecomdev-payments**](https://github.com/sty-alt/ecomdev-payments) | Учёт оплат учебного центра: REST API, страница для телефона и Telegram-бот, CI | Fastify · Zod · SQLite · grammY |
 | [**NexodaMM**](https://github.com/sty-alt/NexodaMM) | Telegram-бот онлайн-записи: услуги, мастера, расписание, напоминания | Python · aiogram 3 · SQLite · APScheduler |
